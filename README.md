@@ -8,7 +8,7 @@ module "ecs-cluster" {
   source  = "NickSolomon-cyber/ecs-cluster/aws"
   name = "cluster name"
   version = "0.0.1"
-  contsianerInsights = "enabled"
+  contaianerInsights = "enabled"
 
 }
 
