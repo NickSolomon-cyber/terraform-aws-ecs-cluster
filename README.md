@@ -1,8 +1,7 @@
 ### Usage
 
 ### Please paste below code
-
-'''
+```
 
 module "ecs-cluster" {
   source  = "NickSolomon-cyber/ecs-cluster/aws"
@@ -11,9 +10,13 @@ module "ecs-cluster" {
   contaianerInsights = "enabled"
 
 }
+```
+
 
 ### Please run the following commands
+```
 
 terraform init
 
 terraform apply -auto-approve
+```
